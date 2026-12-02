@@ -1767,3 +1767,9 @@
 2026-12-01T10:38:54+0000 INFO root: Watch task: watch_reported 0
 2026-12-01T10:38:54+0000 INFO root: Share task: share_reported OK
 2026-12-01T10:38:55+0000 INFO root: Daily summary written to logs/goldshoot0720/daily_summary.md and GitHub Step Summary.
+2026-12-02T08:45:02+0000 INFO root: Pruned 4 event log records older than 2026-11-03.
+2026-12-02T08:45:02+0000 INFO root: Logged in as 小毛的班鋒兄 (1875212), account coins: 577.4, level: Lv6, exp: 35339, exp to next: None, days at 15 exp/day: None
+2026-12-02T08:45:03+0000 INFO root: Selected video: BV18j1yzuExH ⚡️ 极 限 四 选 一 ⚡️
+2026-12-02T08:45:03+0000 INFO root: Watch task: watch_reported 0
+2026-12-02T08:45:03+0000 INFO root: Share task: share_reported OK
+2026-12-02T08:45:03+0000 INFO root: Daily summary written to logs/goldshoot0720/daily_summary.md and GitHub Step Summary.

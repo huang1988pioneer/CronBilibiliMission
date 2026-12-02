@@ -1,5 +1,5 @@
 {
-  "account_coins": 576.4,
+  "account_coins": 577.4,
   "coin_balance_notification": {
     "reason": "stagnant_coin_streak_below_threshold",
     "status": "email_skipped",
@@ -13,39 +13,39 @@
     "target_experience": 50,
     "videos": []
   },
-  "completed": true,
+  "completed": false,
   "confirmations_done": [],
-  "date": "2026-12-01",
-  "dice": 5,
+  "date": "2026-12-02",
+  "dice": 6,
   "initial_done": true,
-  "initial_done_at_taipei": "2026-12-01T18:38:53+08:00",
+  "initial_done_at_taipei": "2026-12-02T16:45:02+08:00",
   "level_info": {
-    "current_exp": 35324,
+    "current_exp": 35339,
     "current_level": 6,
     "days_to_next_level_at_15_exp_per_day": null,
     "exp_to_next_level": null,
     "level_breakthrough_dates_at_15_exp_per_day": {
       "lv3": {
         "days_at_15_exp_per_day": 0,
-        "estimated_date": "2026-12-01",
+        "estimated_date": "2026-12-02",
         "exp_remaining": 0,
         "required_exp": 1500
       },
       "lv4": {
         "days_at_15_exp_per_day": 0,
-        "estimated_date": "2026-12-01",
+        "estimated_date": "2026-12-02",
         "exp_remaining": 0,
         "required_exp": 4500
       },
       "lv5": {
         "days_at_15_exp_per_day": 0,
-        "estimated_date": "2026-12-01",
+        "estimated_date": "2026-12-02",
         "exp_remaining": 0,
         "required_exp": 10800
       },
       "lv6": {
         "days_at_15_exp_per_day": 0,
-        "estimated_date": "2026-12-01",
+        "estimated_date": "2026-12-02",
         "exp_remaining": 0,
         "required_exp": 28800
       }
@@ -57,7 +57,9 @@
     "status": "email_skipped"
   },
   "login_status": "logged_in",
-  "missing_after": [],
+  "missing_after": [
+    "share"
+  ],
   "reward_after": {
     "data": {
       "coins": 0,
@@ -65,7 +67,7 @@
       "identify_card": false,
       "login": true,
       "safe_question": true,
-      "share": true,
+      "share": false,
       "tel": true,
       "watch": true
     },
@@ -73,15 +75,15 @@
     "status": "reward_checked"
   },
   "share_status": "share_reported",
-  "target_hour_24h": 7,
+  "target_hour_24h": 9,
   "task": "daily_experience",
   "timezone": "Asia/Taipei",
   "video": {
-    "aid": 117686818440393,
-    "bvid": "BV1JJ1sziEvg",
-    "cid": 43960762740,
-    "title": "“一想到要单开族谱，这哥们的嘴角就没压下过！”"
+    "aid": 117699887765952,
+    "bvid": "BV18j1yzuExH",
+    "cid": 44026891017,
+    "title": "⚡️ 极 限 四 选 一 ⚡️"
   },
   "watch_status": "watch_reported",
-  "weekday": 2
+  "weekday": 3
 }
