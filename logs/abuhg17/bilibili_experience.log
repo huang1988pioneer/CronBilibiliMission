@@ -1879,3 +1879,12 @@
 2026-12-02T08:45:01+0000 INFO root: Watch task: watch_reported 0
 2026-12-02T08:45:01+0000 INFO root: Share task: share_reported OK
 2026-12-02T08:45:02+0000 INFO root: Daily summary written to logs/abuhg17/daily_summary.md and GitHub Step Summary.
+2026-12-03T11:16:05+0000 INFO root: Pruned 4 event log records older than 2026-11-04.
+2026-12-03T11:16:05+0000 INFO root: Logged in as FENGTUINFO (2117627494), account coins: 333.7, level: Lv5, exp: 16645, exp to next: 12155, days at 15 exp/day: 811
+2026-12-03T11:16:06+0000 INFO root: Selected video: BV1wHkkz7Etq “顶级角色魅力这块”
+2026-12-03T11:16:06+0000 INFO root: Watch task: watch_reported 0
+2026-12-03T11:16:06+0000 INFO root: Share task: share_reported OK
+2026-12-03T11:16:07+0000 INFO root: Gave 2 coin(s) to BV1KB1rztE4P.
+2026-12-03T11:16:07+0000 INFO root: Gave 2 coin(s) to BV1wHkkz7Etq.
+2026-12-03T11:16:08+0000 INFO root: Gave 1 coin(s) to BV1w5kBziE3U.
+2026-12-03T11:16:08+0000 INFO root: Daily summary written to logs/abuhg17/daily_summary.md and GitHub Step Summary.

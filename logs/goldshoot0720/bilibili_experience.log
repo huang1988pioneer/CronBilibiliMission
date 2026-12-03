@@ -1773,3 +1773,9 @@
 2026-12-02T08:45:03+0000 INFO root: Watch task: watch_reported 0
 2026-12-02T08:45:03+0000 INFO root: Share task: share_reported OK
 2026-12-02T08:45:03+0000 INFO root: Daily summary written to logs/goldshoot0720/daily_summary.md and GitHub Step Summary.
+2026-12-03T11:16:08+0000 INFO root: Pruned 4 event log records older than 2026-11-04.
+2026-12-03T11:16:09+0000 INFO root: Logged in as 小毛的班鋒兄 (1875212), account coins: 578.4, level: Lv6, exp: 35354, exp to next: None, days at 15 exp/day: None
+2026-12-03T11:16:09+0000 INFO root: Selected video: BV1ZM1zzuErW 深度拆解DeepSeek开源Deepinfer！国模配国卡！华为昇腾商业闭环跑通了！
+2026-12-03T11:16:09+0000 INFO root: Watch task: watch_reported 0
+2026-12-03T11:16:10+0000 INFO root: Share task: share_reported OK
+2026-12-03T11:16:10+0000 INFO root: Daily summary written to logs/goldshoot0720/daily_summary.md and GitHub Step Summary.

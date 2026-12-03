@@ -1,52 +1,77 @@
 {
-  "account_coins": 332.7,
+  "account_coins": 333.7,
   "coin_balance_notification": {
     "reason": "stagnant_coin_streak_below_threshold",
     "status": "email_skipped",
-    "streak_days": 2
+    "streak_days": 1
   },
   "coin_task": {
-    "coins_spent": 0,
+    "coins_spent": 5,
     "experience_before": 0,
-    "reason": "balance_not_over_333",
-    "status": "coin_skipped",
+    "reason": "completed",
+    "status": "coins_given",
     "target_experience": 50,
-    "videos": []
+    "videos": [
+      {
+        "aid": 117714836325267,
+        "bvid": "BV1KB1rztE4P",
+        "coins": 2,
+        "message": "OK",
+        "status": "coins_given",
+        "title": "大肥鱼：“今天吃橘子、玉米和布丁！”"
+      },
+      {
+        "aid": 117721194892217,
+        "bvid": "BV1wHkkz7Etq",
+        "coins": 2,
+        "message": "OK",
+        "status": "coins_given",
+        "title": "“顶级角色魅力这块”"
+      },
+      {
+        "aid": 117719601054838,
+        "bvid": "BV1w5kBziE3U",
+        "coins": 1,
+        "message": "OK",
+        "status": "coins_given",
+        "title": "白小纯童家堡时期，大哥位就是大哥位啊"
+      }
+    ]
   },
   "completed": true,
   "confirmations_done": [],
-  "date": "2026-12-02",
-  "dice": 2,
+  "date": "2026-12-03",
+  "dice": 6,
   "initial_done": true,
-  "initial_done_at_taipei": "2026-12-02T16:44:59+08:00",
+  "initial_done_at_taipei": "2026-12-03T19:16:05+08:00",
   "level_info": {
-    "current_exp": 16630,
+    "current_exp": 16645,
     "current_level": 5,
-    "days_to_next_level_at_15_exp_per_day": 812,
-    "exp_to_next_level": 12170,
+    "days_to_next_level_at_15_exp_per_day": 811,
+    "exp_to_next_level": 12155,
     "level_breakthrough_dates_at_15_exp_per_day": {
       "lv3": {
         "days_at_15_exp_per_day": 0,
-        "estimated_date": "2026-12-02",
+        "estimated_date": "2026-12-03",
         "exp_remaining": 0,
         "required_exp": 1500
       },
       "lv4": {
         "days_at_15_exp_per_day": 0,
-        "estimated_date": "2026-12-02",
+        "estimated_date": "2026-12-03",
         "exp_remaining": 0,
         "required_exp": 4500
       },
       "lv5": {
         "days_at_15_exp_per_day": 0,
-        "estimated_date": "2026-12-02",
+        "estimated_date": "2026-12-03",
         "exp_remaining": 0,
         "required_exp": 10800
       },
       "lv6": {
-        "days_at_15_exp_per_day": 812,
+        "days_at_15_exp_per_day": 811,
         "estimated_date": "2029-02-21",
-        "exp_remaining": 12170,
+        "exp_remaining": 12155,
         "required_exp": 28800
       }
     },
@@ -60,7 +85,7 @@
   "missing_after": [],
   "reward_after": {
     "data": {
-      "coins": 0,
+      "coins": 50,
       "email": true,
       "identify_card": false,
       "login": true,
@@ -73,15 +98,15 @@
     "status": "reward_checked"
   },
   "share_status": "share_reported",
-  "target_hour_24h": 5,
+  "target_hour_24h": 10,
   "task": "daily_experience",
   "timezone": "Asia/Taipei",
   "video": {
-    "aid": 117704249837843,
-    "bvid": "BV1uT1QzbEmM",
-    "cid": 44044911408,
-    "title": "此心已尽，此路无悔，此局皆好！"
+    "aid": 117721194892217,
+    "bvid": "BV1wHkkz7Etq",
+    "cid": 44130239433,
+    "title": "“顶级角色魅力这块”"
   },
   "watch_status": "watch_reported",
-  "weekday": 3
+  "weekday": 4
 }
