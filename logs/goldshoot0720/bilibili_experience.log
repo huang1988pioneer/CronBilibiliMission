@@ -1785,3 +1785,6 @@
 2026-12-04T09:35:52+0000 INFO root: Watch task: watch_reported 0
 2026-12-04T09:35:52+0000 INFO root: Share task: share_reported OK
 2026-12-04T09:35:52+0000 INFO root: Daily summary written to logs/goldshoot0720/daily_summary.md and GitHub Step Summary.
+2026-12-04T18:55:18+0000 INFO root: Pruned 4 event log records older than 2026-11-06.
+2026-12-04T18:55:18+0000 INFO root: Waiting. Now 2:00 Taipei, target is 8:00.
+2026-12-04T18:55:18+0000 INFO root: Daily summary written to logs/goldshoot0720/daily_summary.md and GitHub Step Summary.
