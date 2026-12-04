@@ -1786,3 +1786,9 @@
 2026-12-03T11:16:05+0000 INFO root: Watch task: watch_reported 0
 2026-12-03T11:16:05+0000 INFO root: Share task: share_reported OK
 2026-12-03T11:16:05+0000 INFO root: Daily summary written to logs/huang1988pioneer/daily_summary.md and GitHub Step Summary.
+2026-12-04T09:35:47+0000 INFO root: Pruned 5 event log records older than 2026-11-05.
+2026-12-04T09:35:47+0000 INFO root: Logged in as 鋒三 (3706990272449316), account coins: 202, level: Lv3, exp: 3200, exp to next: 1300, days at 15 exp/day: 87
+2026-12-04T09:35:48+0000 INFO root: Selected video: BV11t12zzEFG 【原创动画】her｜自由与毅然 OC动画
+2026-12-04T09:35:48+0000 INFO root: Watch task: watch_reported 0
+2026-12-04T09:35:48+0000 INFO root: Share task: share_reported OK
+2026-12-04T09:35:49+0000 INFO root: Daily summary written to logs/huang1988pioneer/daily_summary.md and GitHub Step Summary.
