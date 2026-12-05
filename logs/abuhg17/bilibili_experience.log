@@ -1904,3 +1904,6 @@
 2026-12-05T10:29:58+0000 INFO root: Watch task: watch_reported 0
 2026-12-05T10:29:58+0000 INFO root: Share task: share_reported OK
 2026-12-05T10:29:59+0000 INFO root: Daily summary written to logs/abuhg17/daily_summary.md and GitHub Step Summary.
+2026-12-05T19:11:27+0000 INFO root: Pruned 4 event log records older than 2026-11-07.
+2026-12-05T19:11:27+0000 INFO root: Waiting. Now 3:00 Taipei, target is 8:00.
+2026-12-05T19:11:27+0000 INFO root: Daily summary written to logs/abuhg17/daily_summary.md and GitHub Step Summary.
