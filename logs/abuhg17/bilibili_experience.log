@@ -1923,3 +1923,8 @@
 2026-12-07T01:49:46+0000 INFO root: Watch task: watch_reported 0
 2026-12-07T01:49:46+0000 INFO root: Share task: share_reported OK
 2026-12-07T01:49:46+0000 INFO root: Daily summary written to logs/abuhg17/daily_summary.md and GitHub Step Summary.
+2026-12-07T11:20:05+0000 INFO root: Logged in as FENGTUINFO (2117627494), account coins: 333.7, level: Lv5, exp: 16770, exp to next: 12030, days at 15 exp/day: 802
+2026-12-07T11:20:06+0000 INFO root: Selected video: BV1hMkWzVEXW 带着2026年的AI穿越回2008，它能帮我抓到凶手吗
+2026-12-07T11:20:06+0000 INFO root: Gave 2 coin(s) to BV1q6kWzHE8B.
+2026-12-07T11:20:07+0000 WARNING root: Coin task failed for BV1VwkYzuEnY: 账号异常,操作失败
+2026-12-07T11:20:07+0000 INFO root: Daily summary written to logs/abuhg17/daily_summary.md and GitHub Step Summary.

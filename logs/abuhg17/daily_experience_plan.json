@@ -1,29 +1,49 @@
 {
-  "account_coins": 332.7,
+  "account_coins": 333.7,
   "coin_balance_notification": {
     "reason": "stagnant_coin_streak_below_threshold",
     "status": "email_skipped",
-    "streak_days": 2
+    "streak_days": 1
   },
   "coin_task": {
-    "coins_spent": 0,
+    "coins_spent": 2,
     "experience_before": 0,
-    "reason": "balance_not_over_333",
-    "status": "coin_skipped",
+    "reason": "api_failed",
+    "status": "coin_incomplete",
     "target_experience": 50,
-    "videos": []
+    "videos": [
+      {
+        "aid": 117726362278340,
+        "bvid": "BV1q6kWzHE8B",
+        "coins": 2,
+        "message": "OK",
+        "status": "coins_given",
+        "title": "三英战吕布"
+      },
+      {
+        "aid": 117733492524703,
+        "bvid": "BV1VwkYzuEnY",
+        "coins": 0,
+        "message": "账号异常,操作失败",
+        "status": "coin_failed",
+        "title": "《G T A : 上 海》"
+      }
+    ]
   },
   "completed": true,
-  "confirmations_done": [],
+  "confirmations_done": [
+    1
+  ],
+  "confirmed_after_1h_at_taipei": "2026-12-07T19:20:04+08:00",
   "date": "2026-12-07",
   "dice": 6,
   "initial_done": true,
   "initial_done_at_taipei": "2026-12-07T09:49:44+08:00",
   "level_info": {
-    "current_exp": 16755,
+    "current_exp": 16770,
     "current_level": 5,
-    "days_to_next_level_at_15_exp_per_day": 803,
-    "exp_to_next_level": 12045,
+    "days_to_next_level_at_15_exp_per_day": 802,
+    "exp_to_next_level": 12030,
     "level_breakthrough_dates_at_15_exp_per_day": {
       "lv3": {
         "days_at_15_exp_per_day": 0,
@@ -44,9 +64,9 @@
         "required_exp": 10800
       },
       "lv6": {
-        "days_at_15_exp_per_day": 803,
-        "estimated_date": "2029-02-17",
-        "exp_remaining": 12045,
+        "days_at_15_exp_per_day": 802,
+        "estimated_date": "2029-02-16",
+        "exp_remaining": 12030,
         "required_exp": 28800
       }
     },
@@ -60,7 +80,7 @@
   "missing_after": [],
   "reward_after": {
     "data": {
-      "coins": 0,
+      "coins": 20,
       "email": true,
       "identify_card": false,
       "login": true,
@@ -72,16 +92,16 @@
     "message": "OK",
     "status": "reward_checked"
   },
-  "share_status": "share_reported",
+  "share_status": "share_skipped",
   "target_hour_24h": 7,
   "task": "daily_experience",
   "timezone": "Asia/Taipei",
   "video": {
-    "aid": 117733677074142,
-    "bvid": "BV1N3CAzyEQR",
-    "cid": 44197612811,
-    "title": "【究极改造】最帅的赛罗眼镜，没有之一"
+    "aid": 117726446094814,
+    "bvid": "BV1hMkWzVEXW",
+    "cid": 44156060041,
+    "title": "带着2026年的AI穿越回2008，它能帮我抓到凶手吗"
   },
-  "watch_status": "watch_reported",
+  "watch_status": "watch_skipped",
   "weekday": 1
 }
