@@ -1,72 +1,52 @@
 {
-  "account_coins": 333.7,
+  "account_coins": 331.7,
   "coin_balance_notification": {
     "reason": "stagnant_coin_streak_below_threshold",
     "status": "email_skipped",
     "streak_days": 1
   },
   "coin_task": {
-    "coins_spent": 2,
+    "coins_spent": 0,
     "experience_before": 0,
-    "reason": "api_failed",
-    "status": "coin_incomplete",
+    "reason": "balance_not_over_333",
+    "status": "coin_skipped",
     "target_experience": 50,
-    "videos": [
-      {
-        "aid": 117726362278340,
-        "bvid": "BV1q6kWzHE8B",
-        "coins": 2,
-        "message": "OK",
-        "status": "coins_given",
-        "title": "三英战吕布"
-      },
-      {
-        "aid": 117733492524703,
-        "bvid": "BV1VwkYzuEnY",
-        "coins": 0,
-        "message": "账号异常,操作失败",
-        "status": "coin_failed",
-        "title": "《G T A : 上 海》"
-      }
-    ]
+    "videos": []
   },
   "completed": true,
-  "confirmations_done": [
-    1
-  ],
-  "confirmed_after_1h_at_taipei": "2026-12-07T19:20:04+08:00",
-  "date": "2026-12-07",
-  "dice": 6,
+  "confirmations_done": [],
+  "date": "2026-12-08",
+  "dice": 3,
   "initial_done": true,
-  "initial_done_at_taipei": "2026-12-07T09:49:44+08:00",
+  "initial_done_at_taipei": "2026-12-08T14:04:13+08:00",
   "level_info": {
-    "current_exp": 16770,
+    "current_exp": 16790,
     "current_level": 5,
-    "days_to_next_level_at_15_exp_per_day": 802,
-    "exp_to_next_level": 12030,
+    "days_to_next_level_at_15_exp_per_day": 801,
+    "exp_to_next_level": 12010,
     "level_breakthrough_dates_at_15_exp_per_day": {
       "lv3": {
         "days_at_15_exp_per_day": 0,
-        "estimated_date": "2026-12-07",
+        "estimated_date": "2026-12-08",
         "exp_remaining": 0,
         "required_exp": 1500
       },
       "lv4": {
         "days_at_15_exp_per_day": 0,
-        "estimated_date": "2026-12-07",
+        "estimated_date": "2026-12-08",
         "exp_remaining": 0,
         "required_exp": 4500
       },
       "lv5": {
         "days_at_15_exp_per_day": 0,
-        "estimated_date": "2026-12-07",
+        "estimated_date": "2026-12-08",
         "exp_remaining": 0,
         "required_exp": 10800
       },
       "lv6": {
-        "days_at_15_exp_per_day": 802,
+        "days_at_15_exp_per_day": 801,
         "estimated_date": "2029-02-16",
-        "exp_remaining": 12030,
+        "exp_remaining": 12010,
         "required_exp": 28800
       }
     },
@@ -80,7 +60,7 @@
   "missing_after": [],
   "reward_after": {
     "data": {
-      "coins": 20,
+      "coins": 0,
       "email": true,
       "identify_card": false,
       "login": true,
@@ -92,16 +72,16 @@
     "message": "OK",
     "status": "reward_checked"
   },
-  "share_status": "share_skipped",
-  "target_hour_24h": 7,
+  "share_status": "share_reported",
+  "target_hour_24h": 5,
   "task": "daily_experience",
   "timezone": "Asia/Taipei",
   "video": {
-    "aid": 117726446094814,
-    "bvid": "BV1hMkWzVEXW",
-    "cid": 44156060041,
-    "title": "带着2026年的AI穿越回2008，它能帮我抓到凶手吗"
+    "aid": 117743575630729,
+    "bvid": "BV1QjkDzQEoq",
+    "cid": 44245846543,
+    "title": "感激相遇，家人们有缘再见！"
   },
-  "watch_status": "watch_skipped",
-  "weekday": 1
+  "watch_status": "watch_reported",
+  "weekday": 2
 }

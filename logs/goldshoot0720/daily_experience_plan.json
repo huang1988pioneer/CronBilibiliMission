@@ -1,5 +1,5 @@
 {
-  "account_coins": 582.4,
+  "account_coins": 583.4,
   "coin_balance_notification": {
     "reason": "stagnant_coin_streak_below_threshold",
     "status": "email_skipped",
@@ -13,44 +13,39 @@
     "target_experience": 50,
     "videos": []
   },
-  "completed": true,
-  "confirmations_done": [
-    1,
-    3
-  ],
-  "confirmed_after_1h_at_taipei": "2026-12-07T09:49:46+08:00",
-  "confirmed_after_3h_at_taipei": "2026-12-07T19:20:07+08:00",
-  "date": "2026-12-07",
-  "dice": 1,
+  "completed": false,
+  "confirmations_done": [],
+  "date": "2026-12-08",
+  "dice": 6,
   "initial_done": true,
-  "initial_done_at_taipei": "2026-12-07T03:10:42+08:00",
+  "initial_done_at_taipei": "2026-12-08T14:04:15+08:00",
   "level_info": {
-    "current_exp": 35419,
+    "current_exp": 35429,
     "current_level": 6,
     "days_to_next_level_at_15_exp_per_day": null,
     "exp_to_next_level": null,
     "level_breakthrough_dates_at_15_exp_per_day": {
       "lv3": {
         "days_at_15_exp_per_day": 0,
-        "estimated_date": "2026-12-07",
+        "estimated_date": "2026-12-08",
         "exp_remaining": 0,
         "required_exp": 1500
       },
       "lv4": {
         "days_at_15_exp_per_day": 0,
-        "estimated_date": "2026-12-07",
+        "estimated_date": "2026-12-08",
         "exp_remaining": 0,
         "required_exp": 4500
       },
       "lv5": {
         "days_at_15_exp_per_day": 0,
-        "estimated_date": "2026-12-07",
+        "estimated_date": "2026-12-08",
         "exp_remaining": 0,
         "required_exp": 10800
       },
       "lv6": {
         "days_at_15_exp_per_day": 0,
-        "estimated_date": "2026-12-07",
+        "estimated_date": "2026-12-08",
         "exp_remaining": 0,
         "required_exp": 28800
       }
@@ -62,7 +57,9 @@
     "status": "email_skipped"
   },
   "login_status": "logged_in",
-  "missing_after": [],
+  "missing_after": [
+    "share"
+  ],
   "reward_after": {
     "data": {
       "coins": 0,
@@ -70,23 +67,23 @@
       "identify_card": false,
       "login": true,
       "safe_question": true,
-      "share": true,
+      "share": false,
       "tel": true,
       "watch": true
     },
     "message": "OK",
     "status": "reward_checked"
   },
-  "share_status": "share_skipped",
-  "target_hour_24h": 2,
+  "share_status": "share_reported",
+  "target_hour_24h": 8,
   "task": "daily_experience",
   "timezone": "Asia/Taipei",
   "video": {
-    "aid": 117734398494126,
-    "bvid": "BV1bWCwz2ENy",
-    "cid": 44202395553,
-    "title": "人民的40K——奸奇篇"
+    "aid": 117739448573274,
+    "bvid": "BV1RgC3z7EJW",
+    "cid": 44227170197,
+    "title": "80，90，00都是垮掉的一代？"
   },
-  "watch_status": "watch_skipped",
-  "weekday": 1
+  "watch_status": "watch_reported",
+  "weekday": 2
 }
