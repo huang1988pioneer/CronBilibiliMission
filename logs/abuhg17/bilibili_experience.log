@@ -1945,3 +1945,11 @@
 2026-12-09T17:49:53+0000 INFO root: Pruned 4 event log records older than 2026-11-11.
 2026-12-09T17:49:53+0000 INFO root: Waiting. Now 1:00 Taipei, target is 10:00.
 2026-12-09T17:49:53+0000 INFO root: Daily summary written to logs/abuhg17/daily_summary.md and GitHub Step Summary.
+2026-12-10T07:30:58+0000 INFO root: Logged in as FENGTUINFO (2117627494), account coins: 333.7, level: Lv5, exp: 16820, exp to next: 11980, days at 15 exp/day: 799
+2026-12-10T07:30:59+0000 INFO root: Selected video: BV15ikQzZET6 【自制ai动画】聊斋系列之《陆判》（上）
+2026-12-10T07:30:59+0000 INFO root: Watch task: watch_reported 0
+2026-12-10T07:30:59+0000 INFO root: Share task: share_reported OK
+2026-12-10T07:31:00+0000 INFO root: Gave 2 coin(s) to BV1uPCvzzEGC.
+2026-12-10T07:31:01+0000 INFO root: Gave 2 coin(s) to BV1A4CuzZEiB.
+2026-12-10T07:31:01+0000 INFO root: Gave 1 coin(s) to BV15ikQzZET6.
+2026-12-10T07:31:02+0000 INFO root: Daily summary written to logs/abuhg17/daily_summary.md and GitHub Step Summary.
