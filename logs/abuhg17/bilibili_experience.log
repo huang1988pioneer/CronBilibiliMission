@@ -1970,3 +1970,8 @@
 2026-12-13T01:57:15+0000 INFO root: Pruned 5 event log records older than 2026-11-14.
 2026-12-13T01:57:15+0000 INFO root: Waiting. Now 9:00 Taipei, target is 11:00.
 2026-12-13T01:57:15+0000 INFO root: Daily summary written to logs/abuhg17/daily_summary.md and GitHub Step Summary.
+2026-12-13T15:51:57+0000 INFO root: Logged in as FENGTUINFO (2117627494), account coins: 331.7, level: Lv5, exp: 16915, exp to next: 11885, days at 15 exp/day: 793
+2026-12-13T15:51:58+0000 INFO root: Selected video: BV1g8C7zZEsH 又一害惨中国小孩的“新型神器”，暴露出多少可怕的逆天家长
+2026-12-13T15:51:58+0000 INFO root: Watch task: watch_reported 0
+2026-12-13T15:51:58+0000 INFO root: Share task: share_reported OK
+2026-12-13T15:51:59+0000 INFO root: Daily summary written to logs/abuhg17/daily_summary.md and GitHub Step Summary.
