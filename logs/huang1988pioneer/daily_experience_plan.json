@@ -1,5 +1,5 @@
 {
-  "account_coins": 211,
+  "account_coins": 212,
   "coin_balance_notification": {
     "reason": "stagnant_coin_streak_below_threshold",
     "status": "email_skipped",
@@ -13,40 +13,40 @@
     "target_experience": 50,
     "videos": []
   },
-  "completed": false,
+  "completed": true,
   "confirmations_done": [],
-  "date": "2026-12-13",
-  "dice": 4,
+  "date": "2026-12-14",
+  "dice": 6,
   "initial_done": true,
-  "initial_done_at_taipei": "2026-12-13T23:51:55+08:00",
+  "initial_done_at_taipei": "2026-12-14T15:40:34+08:00",
   "level_info": {
-    "current_exp": 3335,
+    "current_exp": 3350,
     "current_level": 3,
-    "days_to_next_level_at_15_exp_per_day": 78,
-    "exp_to_next_level": 1165,
+    "days_to_next_level_at_15_exp_per_day": 77,
+    "exp_to_next_level": 1150,
     "level_breakthrough_dates_at_15_exp_per_day": {
       "lv3": {
         "days_at_15_exp_per_day": 0,
-        "estimated_date": "2026-12-13",
+        "estimated_date": "2026-12-14",
         "exp_remaining": 0,
         "required_exp": 1500
       },
       "lv4": {
-        "days_at_15_exp_per_day": 78,
+        "days_at_15_exp_per_day": 77,
         "estimated_date": "2027-03-01",
-        "exp_remaining": 1165,
+        "exp_remaining": 1150,
         "required_exp": 4500
       },
       "lv5": {
-        "days_at_15_exp_per_day": 498,
+        "days_at_15_exp_per_day": 497,
         "estimated_date": "2028-04-24",
-        "exp_remaining": 7465,
+        "exp_remaining": 7450,
         "required_exp": 10800
       },
       "lv6": {
-        "days_at_15_exp_per_day": 1698,
+        "days_at_15_exp_per_day": 1697,
         "estimated_date": "2031-08-07",
-        "exp_remaining": 25465,
+        "exp_remaining": 25450,
         "required_exp": 28800
       }
     },
@@ -57,9 +57,7 @@
     "status": "email_skipped"
   },
   "login_status": "logged_in",
-  "missing_after": [
-    "share"
-  ],
+  "missing_after": [],
   "reward_after": {
     "data": {
       "coins": 0,
@@ -67,7 +65,7 @@
       "identify_card": false,
       "login": true,
       "safe_question": false,
-      "share": false,
+      "share": true,
       "tel": true,
       "watch": true
     },
@@ -75,15 +73,15 @@
     "status": "reward_checked"
   },
   "share_status": "share_reported",
-  "target_hour_24h": 11,
+  "target_hour_24h": 7,
   "task": "daily_experience",
   "timezone": "Asia/Taipei",
   "video": {
-    "aid": 117754480827085,
-    "bvid": "BV1uPCvzzEGC",
-    "cid": 44298866008,
-    "title": "沈腾·斯内普在霍格沃茨的第一堂课"
+    "aid": 117761812471559,
+    "bvid": "BV1MBCJzcESP",
+    "cid": 44346180613,
+    "title": "《 结 婚 》"
   },
   "watch_status": "watch_reported",
-  "weekday": 7
+  "weekday": 1
 }

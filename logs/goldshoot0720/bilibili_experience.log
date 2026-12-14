@@ -1859,3 +1859,9 @@
 2026-12-13T15:52:00+0000 INFO root: Watch task: watch_reported 0
 2026-12-13T15:52:01+0000 INFO root: Share task: share_reported OK
 2026-12-13T15:52:01+0000 INFO root: Daily summary written to logs/goldshoot0720/daily_summary.md and GitHub Step Summary.
+2026-12-14T07:40:37+0000 INFO root: Pruned 4 event log records older than 2026-11-15.
+2026-12-14T07:40:38+0000 INFO root: Logged in as 小毛的班鋒兄 (1875212), account coins: 589.4, level: Lv6, exp: 35514, exp to next: None, days at 15 exp/day: None
+2026-12-14T07:40:38+0000 INFO root: Selected video: BV1g8C7zZEsH 又一害惨中国小孩的“新型神器”，暴露出多少可怕的逆天家长
+2026-12-14T07:40:39+0000 INFO root: Watch task: watch_reported 0
+2026-12-14T07:40:39+0000 INFO root: Share task: share_reported OK
+2026-12-14T07:40:39+0000 INFO root: Daily summary written to logs/goldshoot0720/daily_summary.md and GitHub Step Summary.

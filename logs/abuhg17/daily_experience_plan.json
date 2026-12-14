@@ -1,5 +1,5 @@
 {
-  "account_coins": 331.7,
+  "account_coins": 332.7,
   "coin_balance_notification": {
     "reason": "stagnant_coin_streak_below_threshold",
     "status": "email_skipped",
@@ -15,38 +15,38 @@
   },
   "completed": false,
   "confirmations_done": [],
-  "date": "2026-12-13",
-  "dice": 4,
+  "date": "2026-12-14",
+  "dice": 2,
   "initial_done": true,
-  "initial_done_at_taipei": "2026-12-13T23:51:57+08:00",
+  "initial_done_at_taipei": "2026-12-14T15:40:36+08:00",
   "level_info": {
-    "current_exp": 16915,
+    "current_exp": 16930,
     "current_level": 5,
-    "days_to_next_level_at_15_exp_per_day": 793,
-    "exp_to_next_level": 11885,
+    "days_to_next_level_at_15_exp_per_day": 792,
+    "exp_to_next_level": 11870,
     "level_breakthrough_dates_at_15_exp_per_day": {
       "lv3": {
         "days_at_15_exp_per_day": 0,
-        "estimated_date": "2026-12-13",
+        "estimated_date": "2026-12-14",
         "exp_remaining": 0,
         "required_exp": 1500
       },
       "lv4": {
         "days_at_15_exp_per_day": 0,
-        "estimated_date": "2026-12-13",
+        "estimated_date": "2026-12-14",
         "exp_remaining": 0,
         "required_exp": 4500
       },
       "lv5": {
         "days_at_15_exp_per_day": 0,
-        "estimated_date": "2026-12-13",
+        "estimated_date": "2026-12-14",
         "exp_remaining": 0,
         "required_exp": 10800
       },
       "lv6": {
-        "days_at_15_exp_per_day": 793,
+        "days_at_15_exp_per_day": 792,
         "estimated_date": "2029-02-13",
-        "exp_remaining": 11885,
+        "exp_remaining": 11870,
         "required_exp": 28800
       }
     },
@@ -75,15 +75,15 @@
     "status": "reward_checked"
   },
   "share_status": "share_reported",
-  "target_hour_24h": 11,
+  "target_hour_24h": 3,
   "task": "daily_experience",
   "timezone": "Asia/Taipei",
   "video": {
-    "aid": 117760789061446,
-    "bvid": "BV1g8C7zZEsH",
-    "cid": 44330649917,
-    "title": "又一害惨中国小孩的“新型神器”，暴露出多少可怕的逆天家长"
+    "aid": 117771593588082,
+    "bvid": "BV1qdyczfEPu",
+    "cid": 44383473660,
+    "title": "酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒"
   },
   "watch_status": "watch_reported",
-  "weekday": 7
+  "weekday": 1
 }

@@ -1867,3 +1867,9 @@
 2026-12-13T15:51:56+0000 INFO root: Watch task: watch_reported 0
 2026-12-13T15:51:56+0000 INFO root: Share task: share_reported OK
 2026-12-13T15:51:57+0000 INFO root: Daily summary written to logs/huang1988pioneer/daily_summary.md and GitHub Step Summary.
+2026-12-14T07:40:34+0000 INFO root: Pruned 4 event log records older than 2026-11-15.
+2026-12-14T07:40:34+0000 INFO root: Logged in as 鋒三 (3706990272449316), account coins: 212, level: Lv3, exp: 3350, exp to next: 1150, days at 15 exp/day: 77
+2026-12-14T07:40:35+0000 INFO root: Selected video: BV1MBCJzcESP 《 结 婚 》
+2026-12-14T07:40:35+0000 INFO root: Watch task: watch_reported 0
+2026-12-14T07:40:35+0000 INFO root: Share task: share_reported OK
+2026-12-14T07:40:36+0000 INFO root: Daily summary written to logs/huang1988pioneer/daily_summary.md and GitHub Step Summary.
