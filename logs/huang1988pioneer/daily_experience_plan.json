@@ -1,5 +1,5 @@
 {
-  "account_coins": 212,
+  "account_coins": 213,
   "coin_balance_notification": {
     "reason": "stagnant_coin_streak_below_threshold",
     "status": "email_skipped",
@@ -15,38 +15,38 @@
   },
   "completed": true,
   "confirmations_done": [],
-  "date": "2026-12-14",
-  "dice": 6,
+  "date": "2026-12-15",
+  "dice": 5,
   "initial_done": true,
-  "initial_done_at_taipei": "2026-12-14T15:40:34+08:00",
+  "initial_done_at_taipei": "2026-12-15T12:55:48+08:00",
   "level_info": {
-    "current_exp": 3350,
+    "current_exp": 3365,
     "current_level": 3,
-    "days_to_next_level_at_15_exp_per_day": 77,
-    "exp_to_next_level": 1150,
+    "days_to_next_level_at_15_exp_per_day": 76,
+    "exp_to_next_level": 1135,
     "level_breakthrough_dates_at_15_exp_per_day": {
       "lv3": {
         "days_at_15_exp_per_day": 0,
-        "estimated_date": "2026-12-14",
+        "estimated_date": "2026-12-15",
         "exp_remaining": 0,
         "required_exp": 1500
       },
       "lv4": {
-        "days_at_15_exp_per_day": 77,
+        "days_at_15_exp_per_day": 76,
         "estimated_date": "2027-03-01",
-        "exp_remaining": 1150,
+        "exp_remaining": 1135,
         "required_exp": 4500
       },
       "lv5": {
-        "days_at_15_exp_per_day": 497,
+        "days_at_15_exp_per_day": 496,
         "estimated_date": "2028-04-24",
-        "exp_remaining": 7450,
+        "exp_remaining": 7435,
         "required_exp": 10800
       },
       "lv6": {
-        "days_at_15_exp_per_day": 1697,
+        "days_at_15_exp_per_day": 1696,
         "estimated_date": "2031-08-07",
-        "exp_remaining": 25450,
+        "exp_remaining": 25435,
         "required_exp": 28800
       }
     },
@@ -77,11 +77,11 @@
   "task": "daily_experience",
   "timezone": "Asia/Taipei",
   "video": {
-    "aid": 117761812471559,
-    "bvid": "BV1MBCJzcESP",
-    "cid": 44346180613,
-    "title": "《 结 婚 》"
+    "aid": 117762332688672,
+    "bvid": "BV13DCEzPEi7",
+    "cid": 44340546637,
+    "title": "零门槛看懂《复联5》！两万字讲透《复联4》后33部影视剧！进影院前必看！"
   },
   "watch_status": "watch_reported",
-  "weekday": 1
+  "weekday": 2
 }
