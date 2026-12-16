@@ -1,5 +1,5 @@
 {
-  "account_coins": 213,
+  "account_coins": 214,
   "coin_balance_notification": {
     "reason": "stagnant_coin_streak_below_threshold",
     "status": "email_skipped",
@@ -13,40 +13,40 @@
     "target_experience": 50,
     "videos": []
   },
-  "completed": true,
+  "completed": false,
   "confirmations_done": [],
-  "date": "2026-12-15",
-  "dice": 5,
+  "date": "2026-12-16",
+  "dice": 1,
   "initial_done": true,
-  "initial_done_at_taipei": "2026-12-15T12:55:48+08:00",
+  "initial_done_at_taipei": "2026-12-16T09:00:46+08:00",
   "level_info": {
-    "current_exp": 3365,
+    "current_exp": 3380,
     "current_level": 3,
-    "days_to_next_level_at_15_exp_per_day": 76,
-    "exp_to_next_level": 1135,
+    "days_to_next_level_at_15_exp_per_day": 75,
+    "exp_to_next_level": 1120,
     "level_breakthrough_dates_at_15_exp_per_day": {
       "lv3": {
         "days_at_15_exp_per_day": 0,
-        "estimated_date": "2026-12-15",
+        "estimated_date": "2026-12-16",
         "exp_remaining": 0,
         "required_exp": 1500
       },
       "lv4": {
-        "days_at_15_exp_per_day": 76,
+        "days_at_15_exp_per_day": 75,
         "estimated_date": "2027-03-01",
-        "exp_remaining": 1135,
+        "exp_remaining": 1120,
         "required_exp": 4500
       },
       "lv5": {
-        "days_at_15_exp_per_day": 496,
+        "days_at_15_exp_per_day": 495,
         "estimated_date": "2028-04-24",
-        "exp_remaining": 7435,
+        "exp_remaining": 7420,
         "required_exp": 10800
       },
       "lv6": {
-        "days_at_15_exp_per_day": 1696,
+        "days_at_15_exp_per_day": 1695,
         "estimated_date": "2031-08-07",
-        "exp_remaining": 25435,
+        "exp_remaining": 25420,
         "required_exp": 28800
       }
     },
@@ -57,7 +57,9 @@
     "status": "email_skipped"
   },
   "login_status": "logged_in",
-  "missing_after": [],
+  "missing_after": [
+    "share"
+  ],
   "reward_after": {
     "data": {
       "coins": 0,
@@ -65,7 +67,7 @@
       "identify_card": false,
       "login": true,
       "safe_question": false,
-      "share": true,
+      "share": false,
       "tel": true,
       "watch": true
     },
@@ -73,15 +75,15 @@
     "status": "reward_checked"
   },
   "share_status": "share_reported",
-  "target_hour_24h": 7,
+  "target_hour_24h": 4,
   "task": "daily_experience",
   "timezone": "Asia/Taipei",
   "video": {
-    "aid": 117762332688672,
-    "bvid": "BV13DCEzPEi7",
-    "cid": 44340546637,
-    "title": "零门槛看懂《复联5》！两万字讲透《复联4》后33部影视剧！进影院前必看！"
+    "aid": 117789075444187,
+    "bvid": "BV1vHUNzVEpP",
+    "cid": 44467292581,
+    "title": "【bilibilitoy】你可以在B站玩到MC酒鬼女神了！【B站AI创造公开赛】"
   },
   "watch_status": "watch_reported",
-  "weekday": 2
+  "weekday": 3
 }

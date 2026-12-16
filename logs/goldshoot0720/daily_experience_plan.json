@@ -1,5 +1,5 @@
 {
-  "account_coins": 590.4,
+  "account_coins": 591.4,
   "coin_balance_notification": {
     "reason": "stagnant_coin_streak_below_threshold",
     "status": "email_skipped",
@@ -13,39 +13,39 @@
     "target_experience": 50,
     "videos": []
   },
-  "completed": true,
+  "completed": false,
   "confirmations_done": [],
-  "date": "2026-12-15",
-  "dice": 1,
+  "date": "2026-12-16",
+  "dice": 5,
   "initial_done": true,
-  "initial_done_at_taipei": "2026-12-15T12:55:54+08:00",
+  "initial_done_at_taipei": "2026-12-16T09:00:50+08:00",
   "level_info": {
-    "current_exp": 35529,
+    "current_exp": 35534,
     "current_level": 6,
     "days_to_next_level_at_15_exp_per_day": null,
     "exp_to_next_level": null,
     "level_breakthrough_dates_at_15_exp_per_day": {
       "lv3": {
         "days_at_15_exp_per_day": 0,
-        "estimated_date": "2026-12-15",
+        "estimated_date": "2026-12-16",
         "exp_remaining": 0,
         "required_exp": 1500
       },
       "lv4": {
         "days_at_15_exp_per_day": 0,
-        "estimated_date": "2026-12-15",
+        "estimated_date": "2026-12-16",
         "exp_remaining": 0,
         "required_exp": 4500
       },
       "lv5": {
         "days_at_15_exp_per_day": 0,
-        "estimated_date": "2026-12-15",
+        "estimated_date": "2026-12-16",
         "exp_remaining": 0,
         "required_exp": 10800
       },
       "lv6": {
         "days_at_15_exp_per_day": 0,
-        "estimated_date": "2026-12-15",
+        "estimated_date": "2026-12-16",
         "exp_remaining": 0,
         "required_exp": 28800
       }
@@ -57,7 +57,9 @@
     "status": "email_skipped"
   },
   "login_status": "logged_in",
-  "missing_after": [],
+  "missing_after": [
+    "share"
+  ],
   "reward_after": {
     "data": {
       "coins": 0,
@@ -65,7 +67,7 @@
       "identify_card": false,
       "login": true,
       "safe_question": true,
-      "share": true,
+      "share": false,
       "tel": true,
       "watch": true
     },
@@ -73,15 +75,15 @@
     "status": "reward_checked"
   },
   "share_status": "share_reported",
-  "target_hour_24h": 3,
+  "target_hour_24h": 8,
   "task": "daily_experience",
   "timezone": "Asia/Taipei",
   "video": {
-    "aid": 117784327488397,
-    "bvid": "BV1hdCRzvEzQ",
-    "cid": 44447567580,
-    "title": "自首无效"
+    "aid": 117766375872673,
+    "bvid": "BV1g1CxzSE8Y",
+    "cid": 44358107707,
+    "title": "《大通透时代》《看完视频整个人都通透了》"
   },
   "watch_status": "watch_reported",
-  "weekday": 2
+  "weekday": 3
 }
