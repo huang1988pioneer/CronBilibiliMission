@@ -1891,3 +1891,8 @@
 2026-12-16T23:57:18+0000 INFO root: Pruned 4 event log records older than 2026-11-18.
 2026-12-16T23:57:18+0000 INFO root: Waiting. Now 7:00 Taipei, target is 8:00.
 2026-12-16T23:57:18+0000 INFO root: Daily summary written to logs/huang1988pioneer/daily_summary.md and GitHub Step Summary.
+2026-12-17T05:37:52+0000 INFO root: Logged in as 鋒三 (3706990272449316), account coins: 215, level: Lv3, exp: 3395, exp to next: 1105, days at 15 exp/day: 74
+2026-12-17T05:37:53+0000 INFO root: Selected video: BV1E5UTzoEoC 齐 天 大 圣【astra6.3＋kling4.5】
+2026-12-17T05:37:53+0000 INFO root: Watch task: watch_reported 0
+2026-12-17T05:37:53+0000 INFO root: Share task: share_reported OK
+2026-12-17T05:37:54+0000 INFO root: Daily summary written to logs/huang1988pioneer/daily_summary.md and GitHub Step Summary.

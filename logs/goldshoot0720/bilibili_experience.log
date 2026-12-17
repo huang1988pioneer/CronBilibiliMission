@@ -1883,3 +1883,8 @@
 2026-12-16T23:57:18+0000 INFO root: Pruned 4 event log records older than 2026-11-18.
 2026-12-16T23:57:18+0000 INFO root: Waiting. Now 7:00 Taipei, target is 10:00.
 2026-12-16T23:57:18+0000 INFO root: Daily summary written to logs/goldshoot0720/daily_summary.md and GitHub Step Summary.
+2026-12-17T05:37:56+0000 INFO root: Logged in as 小毛的班鋒兄 (1875212), account coins: 592.4, level: Lv6, exp: 35559, exp to next: None, days at 15 exp/day: None
+2026-12-17T05:37:57+0000 INFO root: Selected video: BV1Gam2z9Eua 无限Token，让 Deepseek 指挥 Astra 6.3 做游戏  · 龙骑士大赛第一期
+2026-12-17T05:37:57+0000 INFO root: Watch task: watch_reported 0
+2026-12-17T05:37:57+0000 INFO root: Share task: share_reported OK
+2026-12-17T05:37:58+0000 INFO root: Daily summary written to logs/goldshoot0720/daily_summary.md and GitHub Step Summary.
