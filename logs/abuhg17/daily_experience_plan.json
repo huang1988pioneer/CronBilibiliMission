@@ -3,7 +3,7 @@
   "coin_balance_notification": {
     "reason": "stagnant_coin_streak_below_threshold",
     "status": "email_skipped",
-    "streak_days": 1
+    "streak_days": 2
   },
   "coin_task": {
     "coins_spent": 0,
@@ -14,16 +14,11 @@
     "videos": []
   },
   "completed": true,
-  "confirmations_done": [
-    1,
-    3
-  ],
-  "confirmed_after_1h_at_taipei": "2026-12-22T15:28:30+08:00",
-  "confirmed_after_3h_at_taipei": "2026-12-22T23:45:19+08:00",
-  "date": "2026-12-22",
-  "dice": 1,
+  "confirmations_done": [],
+  "date": "2026-12-23",
+  "dice": 2,
   "initial_done": true,
-  "initial_done_at_taipei": "2026-12-22T08:22:34+08:00",
+  "initial_done_at_taipei": "2026-12-23T06:56:22+08:00",
   "level_info": {
     "current_exp": 17165,
     "current_level": 5,
@@ -32,25 +27,25 @@
     "level_breakthrough_dates_at_15_exp_per_day": {
       "lv3": {
         "days_at_15_exp_per_day": 0,
-        "estimated_date": "2026-12-22",
+        "estimated_date": "2026-12-23",
         "exp_remaining": 0,
         "required_exp": 1500
       },
       "lv4": {
         "days_at_15_exp_per_day": 0,
-        "estimated_date": "2026-12-22",
+        "estimated_date": "2026-12-23",
         "exp_remaining": 0,
         "required_exp": 4500
       },
       "lv5": {
         "days_at_15_exp_per_day": 0,
-        "estimated_date": "2026-12-22",
+        "estimated_date": "2026-12-23",
         "exp_remaining": 0,
         "required_exp": 10800
       },
       "lv6": {
         "days_at_15_exp_per_day": 776,
-        "estimated_date": "2029-02-05",
+        "estimated_date": "2029-02-06",
         "exp_remaining": 11635,
         "required_exp": 28800
       }
@@ -77,16 +72,16 @@
     "message": "OK",
     "status": "reward_checked"
   },
-  "share_status": "share_skipped",
-  "target_hour_24h": 3,
+  "share_status": "share_reported",
+  "target_hour_24h": 5,
   "task": "daily_experience",
   "timezone": "Asia/Taipei",
   "video": {
-    "aid": 117813318522734,
-    "bvid": "BV1k8U7zxEMu",
-    "cid": 44591418441,
-    "title": "毁灭大专转学第一天，就把钢铁侠气哭了"
+    "aid": 117829156407239,
+    "bvid": "BV13gU6zzE7K",
+    "cid": 44668290277,
+    "title": "这谁看了不迷糊？！爆肝1000+张原画 古法手搓"
   },
-  "watch_status": "watch_skipped",
-  "weekday": 2
+  "watch_status": "watch_reported",
+  "weekday": 3
 }
