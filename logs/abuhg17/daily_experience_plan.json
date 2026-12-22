@@ -1,9 +1,9 @@
 {
-  "account_coins": 330.7,
+  "account_coins": 331.7,
   "coin_balance_notification": {
     "reason": "stagnant_coin_streak_below_threshold",
     "status": "email_skipped",
-    "streak_days": 2
+    "streak_days": 1
   },
   "coin_task": {
     "coins_spent": 0,
@@ -14,16 +14,19 @@
     "videos": []
   },
   "completed": true,
-  "confirmations_done": [],
+  "confirmations_done": [
+    1
+  ],
+  "confirmed_after_1h_at_taipei": "2026-12-22T15:28:30+08:00",
   "date": "2026-12-22",
   "dice": 1,
   "initial_done": true,
   "initial_done_at_taipei": "2026-12-22T08:22:34+08:00",
   "level_info": {
-    "current_exp": 17150,
+    "current_exp": 17165,
     "current_level": 5,
-    "days_to_next_level_at_15_exp_per_day": 777,
-    "exp_to_next_level": 11650,
+    "days_to_next_level_at_15_exp_per_day": 776,
+    "exp_to_next_level": 11635,
     "level_breakthrough_dates_at_15_exp_per_day": {
       "lv3": {
         "days_at_15_exp_per_day": 0,
@@ -44,9 +47,9 @@
         "required_exp": 10800
       },
       "lv6": {
-        "days_at_15_exp_per_day": 777,
-        "estimated_date": "2029-02-06",
-        "exp_remaining": 11650,
+        "days_at_15_exp_per_day": 776,
+        "estimated_date": "2029-02-05",
+        "exp_remaining": 11635,
         "required_exp": 28800
       }
     },
@@ -72,7 +75,7 @@
     "message": "OK",
     "status": "reward_checked"
   },
-  "share_status": "share_reported",
+  "share_status": "share_skipped",
   "target_hour_24h": 3,
   "task": "daily_experience",
   "timezone": "Asia/Taipei",
@@ -82,6 +85,6 @@
     "cid": 44591418441,
     "title": "毁灭大专转学第一天，就把钢铁侠气哭了"
   },
-  "watch_status": "watch_reported",
+  "watch_status": "watch_skipped",
   "weekday": 2
 }
