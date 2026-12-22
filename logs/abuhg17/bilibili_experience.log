@@ -2069,3 +2069,8 @@
 2026-12-21T17:49:34+0000 INFO root: Pruned 5 event log records older than 2026-11-23.
 2026-12-21T17:49:34+0000 INFO root: Waiting. Now 1:00 Taipei, target is 3:00.
 2026-12-21T17:49:34+0000 INFO root: Daily summary written to logs/abuhg17/daily_summary.md and GitHub Step Summary.
+2026-12-22T00:22:34+0000 INFO root: Logged in as FENGTUINFO (2117627494), account coins: 330.7, level: Lv5, exp: 17150, exp to next: 11650, days at 15 exp/day: 777
+2026-12-22T00:22:35+0000 INFO root: Selected video: BV1k8U7zxEMu 毁灭大专转学第一天，就把钢铁侠气哭了
+2026-12-22T00:22:35+0000 INFO root: Watch task: watch_reported 0
+2026-12-22T00:22:35+0000 INFO root: Share task: share_reported OK
+2026-12-22T00:22:36+0000 INFO root: Daily summary written to logs/abuhg17/daily_summary.md and GitHub Step Summary.
