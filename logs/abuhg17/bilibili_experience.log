@@ -2096,3 +2096,7 @@
 2026-12-23T22:47:59+0000 INFO root: Watch task: watch_reported 0
 2026-12-23T22:47:59+0000 INFO root: Share task: share_reported OK
 2026-12-23T22:47:59+0000 INFO root: Daily summary written to logs/abuhg17/daily_summary.md and GitHub Step Summary.
+2026-12-24T03:07:32+0000 INFO root: Logged in as FENGTUINFO (2117627494), account coins: 333.7, level: Lv5, exp: 17195, exp to next: 11605, days at 15 exp/day: 774
+2026-12-24T03:07:33+0000 INFO root: Selected video: BV1KpUkzMEzs 《望父成龙》【年度动画巡礼】
+2026-12-24T03:07:33+0000 WARNING root: Coin task failed for BV1VxU8zmEXE: 非法的投币数量
+2026-12-24T03:07:33+0000 INFO root: Daily summary written to logs/abuhg17/daily_summary.md and GitHub Step Summary.
