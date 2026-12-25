@@ -2114,3 +2114,6 @@
 2026-12-25T02:58:24+0000 INFO root: Watch task: watch_reported 0
 2026-12-25T02:58:24+0000 INFO root: Share task: share_reported OK
 2026-12-25T02:58:24+0000 INFO root: Daily summary written to logs/abuhg17/daily_summary.md and GitHub Step Summary.
+2026-12-25T10:11:44+0000 INFO root: Logged in as FENGTUINFO (2117627494), account coins: 330.7, level: Lv5, exp: 17250, exp to next: 11550, days at 15 exp/day: 770
+2026-12-25T10:11:45+0000 INFO root: Daily experience tasks already complete.
+2026-12-25T10:11:45+0000 INFO root: Daily summary written to logs/abuhg17/daily_summary.md and GitHub Step Summary.
