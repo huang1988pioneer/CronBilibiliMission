@@ -2151,3 +2151,8 @@
 2026-12-27T22:04:04+0000 INFO root: Watch task: watch_reported 0
 2026-12-27T22:04:05+0000 INFO root: Share task: share_reported OK
 2026-12-27T22:04:05+0000 INFO root: Daily summary written to logs/abuhg17/daily_summary.md and GitHub Step Summary.
+2026-12-28T02:03:18+0000 INFO root: Logged in as FENGTUINFO (2117627494), account coins: 333.7, level: Lv5, exp: 17295, exp to next: 11505, days at 15 exp/day: 767
+2026-12-28T02:03:18+0000 INFO root: Selected video: BV1jJUDzGEbo 《思念の小曲》你听得到“有谁能比我知道 你的温柔像羽毛”
+2026-12-28T02:03:19+0000 INFO root: Gave 2 coin(s) to BV1qo2LzGE4X.
+2026-12-28T02:03:20+0000 WARNING root: Coin task failed for BV1dG23zdEX7: 账号异常,操作失败
+2026-12-28T02:03:20+0000 INFO root: Daily summary written to logs/abuhg17/daily_summary.md and GitHub Step Summary.

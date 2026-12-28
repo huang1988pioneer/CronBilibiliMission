@@ -1,29 +1,49 @@
 {
-  "account_coins": 332.7,
+  "account_coins": 333.7,
   "coin_balance_notification": {
     "reason": "stagnant_coin_streak_below_threshold",
     "status": "email_skipped",
-    "streak_days": 2
+    "streak_days": 1
   },
   "coin_task": {
-    "coins_spent": 0,
+    "coins_spent": 2,
     "experience_before": 0,
-    "reason": "balance_not_over_333",
-    "status": "coin_skipped",
+    "reason": "api_failed",
+    "status": "coin_incomplete",
     "target_experience": 50,
-    "videos": []
+    "videos": [
+      {
+        "aid": 117857996245708,
+        "bvid": "BV1qo2LzGE4X",
+        "coins": 2,
+        "message": "OK",
+        "status": "coins_given",
+        "title": "复联5这么拍！影院炸了我都夸它响！"
+      },
+      {
+        "aid": 117854926018140,
+        "bvid": "BV1dG23zdEX7",
+        "coins": 0,
+        "message": "账号异常,操作失败",
+        "status": "coin_failed",
+        "title": "《鬼灭之刃：无限城篇·黎明倒计时篇》一人历时5天做出103分钟大结局完整版！【年度动画巡礼】"
+      }
+    ]
   },
   "completed": true,
-  "confirmations_done": [],
+  "confirmations_done": [
+    1
+  ],
+  "confirmed_after_1h_at_taipei": "2026-12-28T10:03:17+08:00",
   "date": "2026-12-28",
   "dice": 4,
   "initial_done": true,
   "initial_done_at_taipei": "2026-12-28T06:04:03+08:00",
   "level_info": {
-    "current_exp": 17280,
+    "current_exp": 17295,
     "current_level": 5,
-    "days_to_next_level_at_15_exp_per_day": 768,
-    "exp_to_next_level": 11520,
+    "days_to_next_level_at_15_exp_per_day": 767,
+    "exp_to_next_level": 11505,
     "level_breakthrough_dates_at_15_exp_per_day": {
       "lv3": {
         "days_at_15_exp_per_day": 0,
@@ -44,9 +64,9 @@
         "required_exp": 10800
       },
       "lv6": {
-        "days_at_15_exp_per_day": 768,
-        "estimated_date": "2029-02-03",
-        "exp_remaining": 11520,
+        "days_at_15_exp_per_day": 767,
+        "estimated_date": "2029-02-02",
+        "exp_remaining": 11505,
         "required_exp": 28800
       }
     },
@@ -60,7 +80,7 @@
   "missing_after": [],
   "reward_after": {
     "data": {
-      "coins": 0,
+      "coins": 20,
       "email": true,
       "identify_card": false,
       "login": true,
@@ -72,16 +92,16 @@
     "message": "OK",
     "status": "reward_checked"
   },
-  "share_status": "share_reported",
+  "share_status": "share_skipped",
   "target_hour_24h": 5,
   "task": "daily_experience",
   "timezone": "Asia/Taipei",
   "video": {
-    "aid": 117844809423697,
-    "bvid": "BV12jSYz5Eis",
-    "cid": 44753617078,
-    "title": "10元到1000元！在中国到底能吃什么样自助餐？"
+    "aid": 117835112126948,
+    "bvid": "BV1jJUDzGEbo",
+    "cid": 44703483742,
+    "title": "《思念の小曲》你听得到“有谁能比我知道 你的温柔像羽毛”"
   },
-  "watch_status": "watch_reported",
+  "watch_status": "watch_skipped",
   "weekday": 1
 }
