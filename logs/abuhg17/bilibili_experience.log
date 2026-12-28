@@ -2156,3 +2156,6 @@
 2026-12-28T02:03:19+0000 INFO root: Gave 2 coin(s) to BV1qo2LzGE4X.
 2026-12-28T02:03:20+0000 WARNING root: Coin task failed for BV1dG23zdEX7: 账号异常,操作失败
 2026-12-28T02:03:20+0000 INFO root: Daily summary written to logs/abuhg17/daily_summary.md and GitHub Step Summary.
+2026-12-28T09:40:30+0000 INFO root: Logged in as FENGTUINFO (2117627494), account coins: 331.7, level: Lv5, exp: 17315, exp to next: 11485, days at 15 exp/day: 766
+2026-12-28T09:40:30+0000 INFO root: Daily experience tasks already complete.
+2026-12-28T09:40:30+0000 INFO root: Daily summary written to logs/abuhg17/daily_summary.md and GitHub Step Summary.
