@@ -3,27 +3,22 @@
   "coin_balance_notification": {
     "reason": "stagnant_coin_streak_below_threshold",
     "status": "email_skipped",
-    "streak_days": 1
+    "streak_days": 2
   },
   "coin_task": {
     "coins_spent": 0,
-    "experience_before": 20,
+    "experience_before": 0,
     "reason": "balance_not_over_333",
     "status": "coin_skipped",
     "target_experience": 50,
     "videos": []
   },
   "completed": true,
-  "confirmations_done": [
-    1,
-    3
-  ],
-  "confirmed_after_1h_at_taipei": "2026-12-28T10:03:17+08:00",
-  "confirmed_after_3h_at_taipei": "2026-12-28T17:40:29+08:00",
-  "date": "2026-12-28",
-  "dice": 4,
+  "confirmations_done": [],
+  "date": "2026-12-29",
+  "dice": 2,
   "initial_done": true,
-  "initial_done_at_taipei": "2026-12-28T06:04:03+08:00",
+  "initial_done_at_taipei": "2026-12-29T04:44:18+08:00",
   "level_info": {
     "current_exp": 17315,
     "current_level": 5,
@@ -32,25 +27,25 @@
     "level_breakthrough_dates_at_15_exp_per_day": {
       "lv3": {
         "days_at_15_exp_per_day": 0,
-        "estimated_date": "2026-12-28",
+        "estimated_date": "2026-12-29",
         "exp_remaining": 0,
         "required_exp": 1500
       },
       "lv4": {
         "days_at_15_exp_per_day": 0,
-        "estimated_date": "2026-12-28",
+        "estimated_date": "2026-12-29",
         "exp_remaining": 0,
         "required_exp": 4500
       },
       "lv5": {
         "days_at_15_exp_per_day": 0,
-        "estimated_date": "2026-12-28",
+        "estimated_date": "2026-12-29",
         "exp_remaining": 0,
         "required_exp": 10800
       },
       "lv6": {
         "days_at_15_exp_per_day": 766,
-        "estimated_date": "2029-02-01",
+        "estimated_date": "2029-02-02",
         "exp_remaining": 11485,
         "required_exp": 28800
       }
@@ -65,7 +60,7 @@
   "missing_after": [],
   "reward_after": {
     "data": {
-      "coins": 20,
+      "coins": 0,
       "email": true,
       "identify_card": false,
       "login": true,
@@ -77,16 +72,16 @@
     "message": "OK",
     "status": "reward_checked"
   },
-  "share_status": "share_skipped",
-  "target_hour_24h": 5,
+  "share_status": "share_reported",
+  "target_hour_24h": 4,
   "task": "daily_experience",
   "timezone": "Asia/Taipei",
   "video": {
-    "aid": 117835112126948,
-    "bvid": "BV1jJUDzGEbo",
-    "cid": 44703483742,
-    "title": "《思念の小曲》你听得到“有谁能比我知道 你的温柔像羽毛”"
+    "aid": 117830078960122,
+    "bvid": "BV18BUrzMEj8",
+    "cid": 44675172338,
+    "title": "【Everywhere We Go】|【“过年の小曲”】"
   },
-  "watch_status": "watch_skipped",
-  "weekday": 1
+  "watch_status": "watch_reported",
+  "weekday": 2
 }
