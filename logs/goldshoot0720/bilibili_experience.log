@@ -2032,3 +2032,6 @@
 2026-12-28T20:44:22+0000 INFO root: Watch task: watch_reported 0
 2026-12-28T20:44:22+0000 INFO root: Share task: share_reported OK
 2026-12-28T20:44:23+0000 INFO root: Daily summary written to logs/goldshoot0720/daily_summary.md and GitHub Step Summary.
+2026-12-29T03:35:57+0000 INFO root: Logged in as 小毛的班鋒兄 (1875212), account coins: 604.4, level: Lv6, exp: 35744, exp to next: None, days at 15 exp/day: None
+2026-12-29T03:35:58+0000 INFO root: Daily experience tasks already complete.
+2026-12-29T03:35:58+0000 INFO root: Daily summary written to logs/goldshoot0720/daily_summary.md and GitHub Step Summary.
