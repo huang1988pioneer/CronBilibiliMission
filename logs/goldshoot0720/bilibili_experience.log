@@ -2038,3 +2038,9 @@
 2026-12-29T12:17:48+0000 INFO root: Logged in as 小毛的班鋒兄 (1875212), account coins: 604.4, level: Lv6, exp: 35744, exp to next: None, days at 15 exp/day: None
 2026-12-29T12:17:48+0000 INFO root: Daily experience tasks already complete.
 2026-12-29T12:17:48+0000 INFO root: Daily summary written to logs/goldshoot0720/daily_summary.md and GitHub Step Summary.
+2026-12-29T23:25:41+0000 INFO root: Pruned 4 event log records older than 2026-12-01.
+2026-12-29T23:25:41+0000 INFO root: Logged in as 小毛的班鋒兄 (1875212), account coins: 605.4, level: Lv6, exp: 35754, exp to next: None, days at 15 exp/day: None
+2026-12-29T23:25:42+0000 INFO root: Selected video: BV1E4SMzhEkW 蚁狮如何挖掘陷阱和捕猎
+2026-12-29T23:25:42+0000 INFO root: Watch task: watch_reported 0
+2026-12-29T23:25:42+0000 INFO root: Share task: share_reported OK
+2026-12-29T23:25:42+0000 INFO root: Daily summary written to logs/goldshoot0720/daily_summary.md and GitHub Step Summary.
