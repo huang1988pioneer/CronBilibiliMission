@@ -2043,3 +2043,6 @@
 2026-12-29T03:35:55+0000 INFO root: Watch task: watch_reported 0
 2026-12-29T03:35:55+0000 INFO root: Share task: share_reported OK
 2026-12-29T03:35:56+0000 INFO root: Daily summary written to logs/huang1988pioneer/daily_summary.md and GitHub Step Summary.
+2026-12-29T12:17:46+0000 INFO root: Logged in as 鋒三 (3706990272449316), account coins: 228, level: Lv3, exp: 3590, exp to next: 910, days at 15 exp/day: 61
+2026-12-29T12:17:46+0000 INFO root: Daily experience tasks already complete.
+2026-12-29T12:17:46+0000 INFO root: Daily summary written to logs/huang1988pioneer/daily_summary.md and GitHub Step Summary.

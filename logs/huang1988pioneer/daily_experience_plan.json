@@ -1,9 +1,9 @@
 {
-  "account_coins": 227,
+  "account_coins": 228,
   "coin_balance_notification": {
     "reason": "stagnant_coin_streak_below_threshold",
     "status": "email_skipped",
-    "streak_days": 2
+    "streak_days": 1
   },
   "coin_task": {
     "coins_spent": 0,
@@ -14,16 +14,19 @@
     "videos": []
   },
   "completed": true,
-  "confirmations_done": [],
+  "confirmations_done": [
+    1
+  ],
+  "confirmed_after_1h_at_taipei": "2026-12-29T20:17:45+08:00",
   "date": "2026-12-29",
   "dice": 6,
   "initial_done": true,
   "initial_done_at_taipei": "2026-12-29T11:35:53+08:00",
   "level_info": {
-    "current_exp": 3575,
+    "current_exp": 3590,
     "current_level": 3,
-    "days_to_next_level_at_15_exp_per_day": 62,
-    "exp_to_next_level": 925,
+    "days_to_next_level_at_15_exp_per_day": 61,
+    "exp_to_next_level": 910,
     "level_breakthrough_dates_at_15_exp_per_day": {
       "lv3": {
         "days_at_15_exp_per_day": 0,
@@ -32,21 +35,21 @@
         "required_exp": 1500
       },
       "lv4": {
-        "days_at_15_exp_per_day": 62,
-        "estimated_date": "2027-03-01",
-        "exp_remaining": 925,
+        "days_at_15_exp_per_day": 61,
+        "estimated_date": "2027-02-28",
+        "exp_remaining": 910,
         "required_exp": 4500
       },
       "lv5": {
-        "days_at_15_exp_per_day": 482,
-        "estimated_date": "2028-04-24",
-        "exp_remaining": 7225,
+        "days_at_15_exp_per_day": 481,
+        "estimated_date": "2028-04-23",
+        "exp_remaining": 7210,
         "required_exp": 10800
       },
       "lv6": {
-        "days_at_15_exp_per_day": 1682,
-        "estimated_date": "2031-08-07",
-        "exp_remaining": 25225,
+        "days_at_15_exp_per_day": 1681,
+        "estimated_date": "2031-08-06",
+        "exp_remaining": 25210,
         "required_exp": 28800
       }
     },
@@ -72,7 +75,7 @@
     "message": "OK",
     "status": "reward_checked"
   },
-  "share_status": "share_reported",
+  "share_status": "share_skipped",
   "target_hour_24h": 8,
   "task": "daily_experience",
   "timezone": "Asia/Taipei",
@@ -82,6 +85,6 @@
     "cid": 44826690764,
     "title": "给你无限枚游戏币，你能把这台推币机推空吗？【B站AI创造公开赛】"
   },
-  "watch_status": "watch_reported",
+  "watch_status": "watch_skipped",
   "weekday": 2
 }
