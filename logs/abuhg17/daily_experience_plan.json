@@ -1,29 +1,57 @@
 {
-  "account_coins": 332.7,
+  "account_coins": 333.7,
   "coin_balance_notification": {
     "reason": "stagnant_coin_streak_below_threshold",
     "status": "email_skipped",
-    "streak_days": 2
+    "streak_days": 1
   },
   "coin_task": {
-    "coins_spent": 0,
+    "coins_spent": 5,
     "experience_before": 0,
-    "reason": "balance_not_over_333",
-    "status": "coin_skipped",
+    "reason": "completed",
+    "status": "coins_given",
     "target_experience": 50,
-    "videos": []
+    "videos": [
+      {
+        "aid": 117865982204517,
+        "bvid": "BV1a22AzhEv5",
+        "coins": 2,
+        "message": "OK",
+        "status": "coins_given",
+        "title": "🍬全听过的也是神人了🍬"
+      },
+      {
+        "aid": 117839759415319,
+        "bvid": "BV1r8SWzCELK",
+        "coins": 2,
+        "message": "OK",
+        "status": "coins_given",
+        "title": "一口气看完貔柴解说的《雍正王朝》（这一口气有点长）"
+      },
+      {
+        "aid": 117864958795139,
+        "bvid": "BV1Eg2wzTEsr",
+        "coins": 1,
+        "message": "OK",
+        "status": "coins_given",
+        "title": "纯稚，乘兴而来"
+      }
+    ]
   },
   "completed": true,
-  "confirmations_done": [],
+  "confirmations_done": [
+    1
+  ],
+  "confirmed_after_1h_at_taipei": "2026-12-30T13:58:45+08:00",
   "date": "2026-12-30",
   "dice": 4,
   "initial_done": true,
   "initial_done_at_taipei": "2026-12-30T07:25:39+08:00",
   "level_info": {
-    "current_exp": 17330,
+    "current_exp": 17345,
     "current_level": 5,
-    "days_to_next_level_at_15_exp_per_day": 765,
-    "exp_to_next_level": 11470,
+    "days_to_next_level_at_15_exp_per_day": 764,
+    "exp_to_next_level": 11455,
     "level_breakthrough_dates_at_15_exp_per_day": {
       "lv3": {
         "days_at_15_exp_per_day": 0,
@@ -44,9 +72,9 @@
         "required_exp": 10800
       },
       "lv6": {
-        "days_at_15_exp_per_day": 765,
-        "estimated_date": "2029-02-02",
-        "exp_remaining": 11470,
+        "days_at_15_exp_per_day": 764,
+        "estimated_date": "2029-02-01",
+        "exp_remaining": 11455,
         "required_exp": 28800
       }
     },
@@ -60,7 +88,7 @@
   "missing_after": [],
   "reward_after": {
     "data": {
-      "coins": 0,
+      "coins": 50,
       "email": true,
       "identify_card": false,
       "login": true,
@@ -72,16 +100,16 @@
     "message": "OK",
     "status": "reward_checked"
   },
-  "share_status": "share_reported",
+  "share_status": "share_skipped",
   "target_hour_24h": 7,
   "task": "daily_experience",
   "timezone": "Asia/Taipei",
   "video": {
-    "aid": 117858516339033,
-    "bvid": "BV1Hh2EzoEXM",
-    "cid": 44833901408,
-    "title": "灭霸，你无法回去，也没人会再叫你扎啤"
+    "aid": 117862526093415,
+    "bvid": "BV16J1fzYEg1",
+    "cid": 44851335058,
+    "title": "Молчание"
   },
-  "watch_status": "watch_reported",
+  "watch_status": "watch_skipped",
   "weekday": 3
 }
