@@ -2186,3 +2186,6 @@
 2026-12-30T14:00:53+0000 INFO root: Logged in as FENGTUINFO (2117627494), account coins: 328.7, level: Lv5, exp: 17395, exp to next: 11405, days at 15 exp/day: 761
 2026-12-30T14:00:54+0000 INFO root: Daily experience tasks already complete.
 2026-12-30T14:00:54+0000 INFO root: Daily summary written to logs/abuhg17/daily_summary.md and GitHub Step Summary.
+2026-12-30T23:29:56+0000 INFO root: Pruned 3 event log records older than 2026-12-02.
+2026-12-30T23:29:56+0000 INFO root: Waiting. Now 7:00 Taipei, target is 8:00.
+2026-12-30T23:29:56+0000 INFO root: Daily summary written to logs/abuhg17/daily_summary.md and GitHub Step Summary.
