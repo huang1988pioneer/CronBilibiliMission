@@ -2053,3 +2053,8 @@
 2026-12-30T23:29:56+0000 INFO root: Pruned 3 event log records older than 2026-12-02.
 2026-12-30T23:29:56+0000 INFO root: Waiting. Now 7:00 Taipei, target is 8:00.
 2026-12-30T23:29:56+0000 INFO root: Daily summary written to logs/goldshoot0720/daily_summary.md and GitHub Step Summary.
+2026-12-31T05:59:31+0000 INFO root: Logged in as 小毛的班鋒兄 (1875212), account coins: 606.4, level: Lv6, exp: 35769, exp to next: None, days at 15 exp/day: None
+2026-12-31T05:59:32+0000 INFO root: Selected video: BV1Pd2gzBEMg 向日葵速通无限城
+2026-12-31T05:59:32+0000 INFO root: Watch task: watch_reported 0
+2026-12-31T05:59:32+0000 INFO root: Share task: share_reported OK
+2026-12-31T05:59:33+0000 INFO root: Daily summary written to logs/goldshoot0720/daily_summary.md and GitHub Step Summary.
