@@ -2072,3 +2072,6 @@
 2027-01-01T15:43:57+0000 INFO root: Logged in as 小毛的班鋒兄 (1875212), account coins: 605.4, level: Lv6, exp: 35809, exp to next: None, days at 15 exp/day: None
 2027-01-01T15:43:58+0000 INFO root: Daily experience tasks already complete.
 2027-01-01T15:43:58+0000 INFO root: Daily summary written to logs/goldshoot0720/daily_summary.md and GitHub Step Summary.
+2027-01-01T23:28:30+0000 INFO root: Pruned 2 event log records older than 2026-12-04.
+2027-01-01T23:28:30+0000 INFO root: Waiting. Now 7:00 Taipei, target is 12:00.
+2027-01-01T23:28:30+0000 INFO root: Daily summary written to logs/goldshoot0720/daily_summary.md and GitHub Step Summary.

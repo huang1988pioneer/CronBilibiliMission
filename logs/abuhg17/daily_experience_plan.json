@@ -3,25 +3,22 @@
   "coin_balance_notification": {
     "reason": "stagnant_coin_streak_below_threshold",
     "status": "email_skipped",
-    "streak_days": 1
+    "streak_days": 2
   },
   "coin_task": {
     "coins_spent": 0,
-    "experience_before": 20,
+    "experience_before": 0,
     "reason": "balance_not_over_333",
     "status": "coin_skipped",
     "target_experience": 50,
     "videos": []
   },
   "completed": true,
-  "confirmations_done": [
-    1
-  ],
-  "confirmed_after_1h_at_taipei": "2027-01-01T23:43:56+08:00",
-  "date": "2027-01-01",
-  "dice": 6,
+  "confirmations_done": [],
+  "date": "2027-01-02",
+  "dice": 1,
   "initial_done": true,
-  "initial_done_at_taipei": "2027-01-01T14:30:46+08:00",
+  "initial_done_at_taipei": "2027-01-02T07:28:28+08:00",
   "level_info": {
     "current_exp": 17445,
     "current_level": 5,
@@ -30,25 +27,25 @@
     "level_breakthrough_dates_at_15_exp_per_day": {
       "lv3": {
         "days_at_15_exp_per_day": 0,
-        "estimated_date": "2027-01-01",
+        "estimated_date": "2027-01-02",
         "exp_remaining": 0,
         "required_exp": 1500
       },
       "lv4": {
         "days_at_15_exp_per_day": 0,
-        "estimated_date": "2027-01-01",
+        "estimated_date": "2027-01-02",
         "exp_remaining": 0,
         "required_exp": 4500
       },
       "lv5": {
         "days_at_15_exp_per_day": 0,
-        "estimated_date": "2027-01-01",
+        "estimated_date": "2027-01-02",
         "exp_remaining": 0,
         "required_exp": 10800
       },
       "lv6": {
         "days_at_15_exp_per_day": 757,
-        "estimated_date": "2029-01-27",
+        "estimated_date": "2029-01-28",
         "exp_remaining": 11355,
         "required_exp": 28800
       }
@@ -63,7 +60,7 @@
   "missing_after": [],
   "reward_after": {
     "data": {
-      "coins": 20,
+      "coins": 0,
       "email": true,
       "identify_card": false,
       "login": true,
@@ -75,16 +72,16 @@
     "message": "OK",
     "status": "reward_checked"
   },
-  "share_status": "share_skipped",
-  "target_hour_24h": 11,
+  "share_status": "share_reported",
+  "target_hour_24h": 7,
   "task": "daily_experience",
   "timezone": "Asia/Taipei",
   "video": {
-    "aid": 117863465615436,
-    "bvid": "BV1gE1ZzLE8B",
-    "cid": 44857297905,
-    "title": "不会有更强的阵容了！唐诗宋词大决战，李白苏轼李清照开麦硬刚"
+    "aid": 117885762541088,
+    "bvid": "BV1HA2ezwEe2",
+    "cid": 44975263617,
+    "title": "【何同学】这个App能让你戒手机"
   },
-  "watch_status": "watch_skipped",
-  "weekday": 5
+  "watch_status": "watch_reported",
+  "weekday": 6
 }
