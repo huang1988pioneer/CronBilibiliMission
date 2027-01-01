@@ -1,29 +1,32 @@
 {
-  "account_coins": 329.7,
+  "account_coins": 328.7,
   "coin_balance_notification": {
     "reason": "stagnant_coin_streak_below_threshold",
     "status": "email_skipped",
-    "streak_days": 2
+    "streak_days": 1
   },
   "coin_task": {
     "coins_spent": 0,
-    "experience_before": 0,
+    "experience_before": 20,
     "reason": "balance_not_over_333",
     "status": "coin_skipped",
     "target_experience": 50,
     "videos": []
   },
   "completed": true,
-  "confirmations_done": [],
+  "confirmations_done": [
+    1
+  ],
+  "confirmed_after_1h_at_taipei": "2027-01-01T23:43:56+08:00",
   "date": "2027-01-01",
   "dice": 6,
   "initial_done": true,
   "initial_done_at_taipei": "2027-01-01T14:30:46+08:00",
   "level_info": {
-    "current_exp": 17410,
+    "current_exp": 17445,
     "current_level": 5,
-    "days_to_next_level_at_15_exp_per_day": 760,
-    "exp_to_next_level": 11390,
+    "days_to_next_level_at_15_exp_per_day": 757,
+    "exp_to_next_level": 11355,
     "level_breakthrough_dates_at_15_exp_per_day": {
       "lv3": {
         "days_at_15_exp_per_day": 0,
@@ -44,9 +47,9 @@
         "required_exp": 10800
       },
       "lv6": {
-        "days_at_15_exp_per_day": 760,
-        "estimated_date": "2029-01-30",
-        "exp_remaining": 11390,
+        "days_at_15_exp_per_day": 757,
+        "estimated_date": "2029-01-27",
+        "exp_remaining": 11355,
         "required_exp": 28800
       }
     },
@@ -60,7 +63,7 @@
   "missing_after": [],
   "reward_after": {
     "data": {
-      "coins": 0,
+      "coins": 20,
       "email": true,
       "identify_card": false,
       "login": true,
@@ -72,7 +75,7 @@
     "message": "OK",
     "status": "reward_checked"
   },
-  "share_status": "share_reported",
+  "share_status": "share_skipped",
   "target_hour_24h": 11,
   "task": "daily_experience",
   "timezone": "Asia/Taipei",
@@ -82,6 +85,6 @@
     "cid": 44857297905,
     "title": "不会有更强的阵容了！唐诗宋词大决战，李白苏轼李清照开麦硬刚"
   },
-  "watch_status": "watch_reported",
+  "watch_status": "watch_skipped",
   "weekday": 5
 }
