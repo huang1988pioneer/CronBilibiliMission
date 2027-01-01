@@ -2064,3 +2064,8 @@
 2026-12-31T23:25:18+0000 INFO root: Pruned 2 event log records older than 2026-12-03.
 2026-12-31T23:25:18+0000 INFO root: Waiting. Now 7:00 Taipei, target is 11:00.
 2026-12-31T23:25:18+0000 INFO root: Daily summary written to logs/goldshoot0720/daily_summary.md and GitHub Step Summary.
+2027-01-01T06:30:49+0000 INFO root: Logged in as 小毛的班鋒兄 (1875212), account coins: 607.4, level: Lv6, exp: 35784, exp to next: None, days at 15 exp/day: None
+2027-01-01T06:30:49+0000 INFO root: Selected video: BV1Hi2rzXE4Y 献血补贴从800涨到4000，这钱到底是谁出的？【商业观察局440】
+2027-01-01T06:30:50+0000 INFO root: Watch task: watch_reported 0
+2027-01-01T06:30:50+0000 INFO root: Share task: share_reported OK
+2027-01-01T06:30:50+0000 INFO root: Daily summary written to logs/goldshoot0720/daily_summary.md and GitHub Step Summary.
